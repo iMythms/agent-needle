@@ -1,0 +1,30 @@
+{
+  "name": "agent-needle",
+  "version": "1.0.0",
+  "description": "Set up AGENTS.md and Markdown memory files for coding agents in your repository.",
+  "author": "iMythms",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iMythms/agent-needle.git"
+  },
+  "bin": {
+    "agent-needle": "bin/agent-needle.js"
+  },
+  "files": [
+    "bin/agent-needle.js",
+    "AGENTS.md",
+    "CLAUDE.md",
+    ".agent/CONFIG.md",
+    ".agent/IDENTITY.md",
+    ".memory/ACTIVE.md",
+    ".memory/INDEX.md",
+    ".gitignore"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}
