@@ -6,23 +6,24 @@ review instructions, project decisions, and unfinished work in Git.
 
 ## Quick start
 
-With Node.js 18 or later, run this from your project root.
+With Node.js 18 or later and Git, run this from your project root to use
+the CLI directly from GitHub.
 
 ```sh
-npx agent-needle@latest init
+npx github:iMythms/agent-needle init
 ```
 
 For Claude Code, include `--claude` to add a `CLAUDE.md` that imports `AGENTS.md`.
 
 ```sh
-npx agent-needle@latest init --claude
+npx github:iMythms/agent-needle init --claude
 ```
 
 To keep the CLI installed in your project, use npm. The install step adds the
 package. The `init` step creates the files.
 
 ```sh
-npm install agent-needle@latest
+npm install github:iMythms/agent-needle
 npx agent-needle init
 ```
 
