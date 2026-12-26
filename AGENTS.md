@@ -65,9 +65,16 @@ consistent with `.agent/CONFIG.md` and higher-priority policies.
 
 ## Memory
 
-Write memory when it will improve a future decision or allow work to resume.
-Batch updates at meaningful milestones or before handing off unfinished work;
-do not log every tool call or create records merely to satisfy a checkpoint.
+### Required checkpoints
+
+Use these checkpoints for every multi-step task, lasting decision or unresolved issue, starting with the first task in a project. Skip routine questions and one-step edits with no follow-up. The template maintenance exception above still applies.
+
+1. **Start or resume.** Read `.agent/CONFIG.md` and `.memory/ACTIVE.md`. Check the current worktree against the handoff. Before the first project edit or long-running check, add or refresh this task in `ACTIVE.md`. Preserve other tasks.
+2. **Record progress.** Update the current task when a result changes the next action, a blocker appears, or the scope changes. Save the next step before switching tasks. Batch related changes and skip tool-by-tool logs.
+3. **Preserve history.** When you verify a change, confirm a blocker or settle a lasting decision, append the outcome, evidence and remaining uncertainty to `.memory/episodes/YYYY-MM-DD.md`. Link the file once from `.memory/INDEX.md`. Keep earlier entries intact.
+4. **Check before handoff or an authorized commit.** Compare the diff and check results with memory. Verify new index links, remove finished tasks and confirm the next session can resume from the files alone. If writes are blocked, report the gap and include the handoff in the response.
+
+### Durable records
 
 - `.memory/state/`: store current verified facts with observation dates and
   sources when useful; correct obsolete state.
@@ -83,9 +90,7 @@ do not log every tool call or create records merely to satisfy a checkpoint.
 
 Maintain `.memory/ACTIVE.md` as the concise resumption point.
 
-For substantive unfinished work, save enough context for another session to
-resume without the conversation. Update at meaningful milestones and before
-handoff; do not wait until completion.
+Keep only unfinished tasks here. Link to durable records instead of copying their history. Use short headings and one paragraph or bullet per source line.
 
 For each active task, include:
 
@@ -95,9 +100,7 @@ For each active task, include:
 - Blocker or next action.
 - Relevant files or decision records.
 
-Remove completed tasks after preserving any useful durable context.
-Completion alone does not require a permanent memory record.
-If no unfinished work remains, write `No active work.`.
+Preserve outcomes before removing completed tasks. If no unfinished work remains, write `No active work.`.
 
 ### Memory safety
 
