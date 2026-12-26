@@ -34,8 +34,13 @@ merge the instructions and ignore rules you want to keep. If you already have
 
 Review `.agent/CONFIG.md`, fill in the relevant placeholders in
 `.agent/IDENTITY.md`, and start your coding agent in the project. Keep secrets
-out of tracked files. The agent can now record unfinished work in
-`.memory/ACTIVE.md` for the next session.
+out of tracked files.
+
+## Memory checkpoints
+
+For each substantive task, the agent records the next step in `.memory/ACTIVE.md` before editing the project or starting a long check. Verified milestones go in dated episodes linked from `.memory/INDEX.md`. Before handoff or an authorized commit, the agent checks the record and removes finished tasks from active work.
+
+The CLI installs instructions. Your coding agent performs the writes. **Existing projects** can adopt the checkpoints by merging the [Memory section](https://github.com/iMythms/agent-needle/blob/main/AGENTS.md#memory) into their own `AGENTS.md`. Running `init` again preserves the existing file.
 
 ## Manual setup
 

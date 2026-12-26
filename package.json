@@ -1,6 +1,6 @@
 {
   "name": "agent-needle",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Set up AGENTS.md and Markdown memory files for coding agents in your repository.",
   "author": "iMythms",
   "license": "MIT",
