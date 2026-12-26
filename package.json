@@ -27,5 +27,6 @@
   },
   "scripts": {
     "test": "node --test"
-  }
+  },
+  "homepage": "https://needle.myth.am"
 }
